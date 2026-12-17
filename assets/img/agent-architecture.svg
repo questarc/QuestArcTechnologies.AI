@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Multi-agent architecture: an orchestrator agent coordinating planner, retrieval, tool-use and guardrail agents over an LLM, vector database and enterprise APIs">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13285c"/><stop offset="1" stop-color="#0c1d47"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+  </defs>
+  <style>
+    text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#e2e8f0}
+    .t{font-size:15px;font-weight:700}.s{font-size:11px;fill:#94a3b8}
+    .ln{stroke:#38bdf8;stroke-width:1.5;fill:none;stroke-dasharray:5 5;marker-end:url(#ar)}
+    .ln{animation:d 1.2s linear infinite}@keyframes d{to{stroke-dashoffset:-20}}
+  </style>
+  <rect x="270" y="20" width="180" height="70" rx="14" fill="url(#g1)"/>
+  <text x="360" y="50" text-anchor="middle" class="t" style="fill:#04102e">Orchestrator Agent</text>
+  <text x="360" y="70" text-anchor="middle" class="s" style="fill:#0a1a3f">Goal decomposition · routing</text>
+  <g>
+    <rect x="20" y="160" width="155" height="70" rx="12" fill="url(#card)" stroke="#1e3a8a"/>
+    <text x="97" y="190" text-anchor="middle" class="t">Planner</text><text x="97" y="210" text-anchor="middle" class="s">ReAct · chain-of-thought</text>
+    <rect x="195" y="160" width="155" height="70" rx="12" fill="url(#card)" stroke="#1e3a8a"/>
+    <text x="272" y="190" text-anchor="middle" class="t">Retriever (RAG)</text><text x="272" y="210" text-anchor="middle" class="s">Embeddings · re-ranking</text>
+    <rect x="370" y="160" width="155" height="70" rx="12" fill="url(#card)" stroke="#1e3a8a"/>
+    <text x="447" y="190" text-anchor="middle" class="t">Tool-Use Agent</text><text x="447" y="210" text-anchor="middle" class="s">Function calling · MCP</text>
+    <rect x="545" y="160" width="155" height="70" rx="12" fill="url(#card)" stroke="#1e3a8a"/>
+    <text x="622" y="190" text-anchor="middle" class="t">Guardrails</text><text x="622" y="210" text-anchor="middle" class="s">PII redaction · evals</text>
+  </g>
+  <path class="ln" d="M300 90C200 110 110 130 97 158"/>
+  <path class="ln" d="M335 90L285 158"/>
+  <path class="ln" d="M385 90L435 158"/>
+  <path class="ln" d="M420 90C520 110 610 130 622 158"/>
+  <g>
+    <rect x="60" y="310" width="180" height="80" rx="12" fill="#0a1a3f" stroke="#5eead4" stroke-opacity=".6"/>
+    <text x="150" y="343" text-anchor="middle" class="t">Foundation LLMs</text><text x="150" y="364" text-anchor="middle" class="s">Fine-tuned · multimodal</text>
+    <rect x="270" y="310" width="180" height="80" rx="12" fill="#0a1a3f" stroke="#5eead4" stroke-opacity=".6"/>
+    <text x="360" y="343" text-anchor="middle" class="t">Vector Database</text><text x="360" y="364" text-anchor="middle" class="s">Semantic memory</text>
+    <rect x="480" y="310" width="180" height="80" rx="12" fill="#0a1a3f" stroke="#5eead4" stroke-opacity=".6"/>
+    <text x="570" y="343" text-anchor="middle" class="t">Enterprise APIs</text><text x="570" y="364" text-anchor="middle" class="s">EHR · core banking · CRM</text>
+  </g>
+  <path class="ln" d="M97 230L140 308"/>
+  <path class="ln" d="M272 230L340 308"/>
+  <path class="ln" d="M447 230L380 308"/>
+  <path class="ln" d="M500 230L560 308"/>
+  <path class="ln" d="M622 230L600 308"/>
+</svg>

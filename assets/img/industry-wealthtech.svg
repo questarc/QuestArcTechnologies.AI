@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Wealthtech AI: portfolio allocation donut and growth curve"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2558"/><stop offset="1" stop-color="#081538"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern></defs><rect width="400" height="260" fill="url(#bg)"/><rect width="400" height="260" fill="url(#grid)"/>
+<g transform="translate(120 115)">
+<circle r="62" fill="none" stroke="#1e3a8a" stroke-width="22"/>
+<circle r="62" fill="none" stroke="#38bdf8" stroke-width="22" stroke-dasharray="150 390" transform="rotate(-90)"/>
+<circle r="62" fill="none" stroke="#5eead4" stroke-width="22" stroke-dasharray="100 390" stroke-dashoffset="-150" transform="rotate(-90)"/>
+<circle r="62" fill="none" stroke="#a78bfa" stroke-width="22" stroke-dasharray="80 390" stroke-dashoffset="-250" transform="rotate(-90)"/>
+<text y="6" text-anchor="middle" font-family="Inter,Arial" font-weight="800" font-size="20" fill="#e0f2fe">+18%</text></g>
+<path d="M220 180C260 170 270 140 300 135S340 90 380 60" fill="none" stroke="url(#ac)" stroke-width="3.5" filter="url(#gl)"/>
+<path d="M220 180C260 170 270 140 300 135S340 90 380 60V200H220Z" fill="#38bdf8" opacity=".1"/>
+<circle cx="380" cy="60" r="5" fill="#e0f2fe" filter="url(#gl)"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+<g fill="#e0f2fe" font-family="Inter,Arial" font-size="12"><text x="24" y="225">AI Robo-Advisory</text><text x="24" y="243" fill="#94a3b8" font-size="10">Portfolio optimisation · Hyper-personalised insights</text></g></svg>

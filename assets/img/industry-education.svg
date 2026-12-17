@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Education AI: graduation cap with adaptive learning nodes"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2558"/><stop offset="1" stop-color="#081538"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern></defs><rect width="400" height="260" fill="url(#bg)"/><rect width="400" height="260" fill="url(#grid)"/>
+<g transform="translate(200 95)" filter="url(#gl)">
+<path d="M-90 0L0-42L90 0L0 42Z" fill="url(#ac)"/>
+<path d="M-55 18V55C-30 75 30 75 55 55V18L0 42Z" fill="#1d4ed8"/>
+<path d="M78 6V58" stroke="#5eead4" stroke-width="3"/><circle cx="78" cy="62" r="6" fill="#5eead4"/></g>
+<g stroke="#7dd3fc" stroke-opacity=".4"><path d="M40 60L90 40M40 60L70 120M310 40L360 70M360 70L340 140"/></g>
+<g fill="#a78bfa"><circle cx="40" cy="60" r="5"/><circle cx="90" cy="40" r="4"/><circle cx="70" cy="120" r="4"/><circle cx="310" cy="40" r="4"/><circle cx="360" cy="70" r="5"/><circle cx="340" cy="140" r="4"/></g>
+<g fill="#e0f2fe" font-family="Inter,Arial" font-size="12"><text x="24" y="225">AI Tutors &amp; Academic Agents</text><text x="24" y="243" fill="#94a3b8" font-size="10">Adaptive learning · Auto-grading · Research copilots</text></g></svg>
